@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prodect</title>
+    <link rel="stylesheet" href="css/Pag 1.css">
+     <link rel="stylesheet" href="https:cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<header>
+<div class="logo">
+    <h4> Noor<span>S</span>een</h4>
+</div>
+<nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="conecte with us.html">Conecte</a></li>
+            </ul>
+        </nav>
+</header>
+<div class="container">
+     <aside>
+            <div class="card card-1">
+	
+</div>
+        </aside>
+</div>
+  <footer>
+         <p>&copy; 2025 All rights reserved</p>
+    </footer>
+</body>
+</html>
